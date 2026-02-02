@@ -1,5 +1,3 @@
-Welcome to the Final_Project wiki!
-
 # Final Project Wiki: Minimal ARM64 Embedded Linux Image using Buildroot for Raspberry Pi 5
 
 ## Project Overview
