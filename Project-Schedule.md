@@ -15,8 +15,8 @@ Issue status and schedule status are kept consistent and updated throughout the 
 | Sprint 2 | [Sprint 2 Issue](https://github.com/Alie20/Final_Project/issues/4) | Build Linux kernel and root filesystem | Alie Eldeen Omar | Done |
 | Sprint 3 | [Sprint 5 Issue](https://github.com/Alie20/Final_Project/issues/5) | Generate bootable SD card image | Alie Eldeen Omar | Done |
 | Sprint 3 | [Sprint 6 Issue](https://github.com/Alie20/Final_Project/issues/6) | Testing the image | Alie Eldeen Omar | Done |
-| Sprint 4 | [Sprint 7 Issue](https://github.com/Alie20/Final_Project/issues/7) | Running applications | Alie Eldeen Omar | ToDo |
-| Sprint 4 | [Sprint 8 Issue](https://github.com/Alie20/Final_Project/issues/8) | Testing the image | Alie Eldeen Omar | ToDo |
+| Sprint 4 | [Sprint 7 Issue](https://github.com/Alie20/Final_Project/issues/7) | Running applications | Alie Eldeen Omar | Done |
+| Sprint 4 | [Sprint 8 Issue](https://github.com/Alie20/Final_Project/issues/8) | Testing the image | Alie Eldeen Omar | Done |
 
 ---
 ## Sprint 1 – System Bring-up
